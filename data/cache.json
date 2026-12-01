@@ -1,12 +1,12 @@
 {
   "weather": {
-    "c": 9,
-    "f": 48,
-    "kmh": 12,
-    "mph": 7,
-    "winddir": 201,
-    "icon": "cloudy",
-    "_ts": "2026-11-29T22:29:13.736Z"
+    "c": 14,
+    "f": 57,
+    "kmh": 25,
+    "mph": 16,
+    "winddir": 217,
+    "icon": "rain",
+    "_ts": "2026-12-01T06:26:52.811Z"
   },
   "tides2d": {
     "_date": "2026-11-23",
@@ -26,10 +26,10 @@
     ]
   },
   "astronomy": {
-    "sunrise": "07:12 AM",
-    "sunset": "04:20 PM",
-    "phaseName": "Waning Gibbous",
-    "phaseIcon": "waning-gibbous",
-    "_date": "2026-11-27"
+    "sunrise": "07:17 AM",
+    "sunset": "04:18 PM",
+    "phaseName": "Last Quarter",
+    "phaseIcon": "last-quarter",
+    "_date": "2026-12-01"
   }
 }
