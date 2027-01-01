@@ -1,12 +1,12 @@
 {
   "weather": {
-    "c": 7,
-    "f": 45,
-    "kmh": 21,
-    "mph": 13,
-    "winddir": 281,
-    "icon": "clear-day",
-    "_ts": "2026-12-31T18:25:18.353Z"
+    "c": 8,
+    "f": 46,
+    "kmh": 33,
+    "mph": 21,
+    "winddir": 275,
+    "icon": "rain",
+    "_ts": "2027-01-01T06:31:38.462Z"
   },
   "tides2d": {
     "_date": "2026-12-31",
@@ -25,10 +25,10 @@
     ]
   },
   "astronomy": {
-    "sunrise": "07:28 AM",
-    "sunset": "04:17 PM",
-    "phaseName": "Waxing Crescent",
-    "phaseIcon": "waxing-crescent",
-    "_date": "2026-12-13"
+    "sunrise": "07:37 AM",
+    "sunset": "04:27 PM",
+    "phaseName": "Waning Crescent",
+    "phaseIcon": "waning-crescent",
+    "_date": "2027-01-01"
   }
 }
